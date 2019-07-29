@@ -1,0 +1,23 @@
+* Dependencies
+- MPI (tested with MPICH)
+- Boost (1.69.0+)
+- rpc provider
+    - rpclib
+    - thallium (coming soon)
+- glibc (for librt and posix threads)
+
+* Build Process
+** With root
+#+BEGIN_SRC bash
+cmake .
+make
+sudo make install
+#+END_SRC
+** Without root
+#+BEGIN_SRC bash
+cmake -DCMAKE_INSTALL_PREFIX:PATH=/path/to/install .
+make
+make install
+#+END_SRC
+** Choosing RPC Library
+(Coming Soon)
