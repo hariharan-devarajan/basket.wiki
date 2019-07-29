@@ -1,3 +1,4 @@
 * Welcome to the Basket wiki!
 Basket is a library which provides distributed data containers for high-performance computing.
+- [[https://github.com/hariharan-devarajan/basket/wiki/Installation][Installing Basket]]
 - [[https://github.com/hariharan-devarajan/basket/wiki/Examples][Usage Examples]]
